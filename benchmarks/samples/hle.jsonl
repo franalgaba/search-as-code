@@ -1,0 +1,2 @@
+{"id":"hle_smoke_1","question":"Which Python standard library module contains TaskGroup for structured concurrency?","answer":"asyncio","choices":["asyncio","threading","multiprocessing","subprocess"]}
+

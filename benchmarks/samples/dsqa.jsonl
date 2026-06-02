@@ -1,0 +1,2 @@
+{"id":"dsqa_smoke_1","question":"Name the Python feature that provides structured concurrency for asyncio tasks.","answer":"TaskGroup","aliases":["asyncio TaskGroup"]}
+

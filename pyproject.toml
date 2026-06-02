@@ -1,0 +1,48 @@
+[build-system]
+requires = []
+build-backend = "build_backend"
+backend-path = ["."]
+
+[project]
+name = "search-as-code"
+version = "0.1.0"
+description = "Composable search primitives for agent-generated retrieval pipelines."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Search as Code contributors" }]
+keywords = ["search", "agents", "retrieval", "code-generation", "research"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/search-as-code/search-as-code"
+Documentation = "https://github.com/search-as-code/search-as-code/tree/main/docs"
+Issues = "https://github.com/search-as-code/search-as-code/issues"
+
+[project.scripts]
+sac = "search_as_code.cli:main"
+sac-bench = "sac_bench.cli:main"
+sac-openai-oauth = "search_as_code.oauth_cli:main"
+
+[tool.uv]
+cache-dir = ".uv-cache"
+cache-keys = [
+  { file = "pyproject.toml" },
+  { file = "build_backend.py" },
+  { file = "src/search_as_code/**/*.py" },
+  { file = "src/sac_bench/**/*.py" },
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
