@@ -11,8 +11,7 @@
 uv sync
 ```
 
-The project uses a tiny in-repo PEP 517 build backend so `uv run sac` works
-without downloading a build backend.
+The project uses the standard `hatchling` build backend.
 
 ## Tests
 
@@ -53,4 +52,3 @@ Do not commit:
 3. Run memory provider CLI smoke tests.
 4. Check docs links.
 5. Ensure no credentials or downloaded datasets are staged.
-

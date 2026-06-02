@@ -1,7 +1,6 @@
 [build-system]
-requires = []
-build-backend = "build_backend"
-backend-path = ["."]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [project]
 name = "search-as-code"
@@ -38,10 +37,12 @@ sac-openai-oauth = "search_as_code.oauth_cli:main"
 cache-dir = ".uv-cache"
 cache-keys = [
   { file = "pyproject.toml" },
-  { file = "build_backend.py" },
   { file = "src/search_as_code/**/*.py" },
   { file = "src/sac_bench/**/*.py" },
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/search_as_code", "src/sac_bench"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

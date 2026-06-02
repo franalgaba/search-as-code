@@ -49,8 +49,7 @@ claims of parity with commercial systems.
 
 ## Install
 
-This repo uses `uv` and keeps uv's cache inside the workspace through
-`pyproject.toml`.
+This repo uses `uv` and the standard `hatchling` build backend.
 
 ```bash
 uv sync
@@ -60,15 +59,6 @@ Run tests:
 
 ```bash
 uv run python -m unittest discover -s tests
-```
-
-The same common commands are available through `make`:
-
-```bash
-make test
-make search-example
-make pipeline-example
-make bench-example
 ```
 
 ## Quick Start
